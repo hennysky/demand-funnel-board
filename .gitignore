@@ -24,3 +24,8 @@ data/private*.json
 *.local.json
 .env
 .env.*
+*.bak
+*.bak-*
+.wbapp_*.genie
+agent_candidates.json
+dingtalk.json

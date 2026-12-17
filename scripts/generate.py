@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Demand Funnel Board · Data Generator & Synchronizer (v1.0.0)
+Demand Funnel Board · Data Generator & Synchronizer (v1.1.0)
 ============================================================
 A lightweight, zero-dependency Python script to aggregate tasks/requirements
 and inject them into index.html's embedded <script id="board-data"> payload.
